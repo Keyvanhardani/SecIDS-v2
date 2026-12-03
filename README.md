@@ -1,10 +1,9 @@
 # SecIDS-v2: Next-Generation Automotive Intrusion Detection
 
 [![GitHub](https://img.shields.io/badge/GitHub-SecIDS--v2-blue?logo=github)](https://github.com/Keyvanhardani/SecIDS-v2)
-[![License](https://img.shields.io/badge/License-CC--BY--NC--4.0-green.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+[![License](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
-[![Dashboard](https://img.shields.io/badge/Dashboard-Live-brightgreen)](https://secids.keyvan.ai/)
 
 **State-of-the-art CAN-Bus intrusion detection using Temporal Convolutional Networks (TCN) and State-Space Models (Mamba)**
 
@@ -262,7 +261,6 @@ SecIDS-v2/
 
 ## 🔗 Links
 
-- 🌐 **Live Dashboard**: [secids.keyvan.ai](https://secids.keyvan.ai/)
 - 📦 **GitHub Repository**: [Keyvanhardani/SecIDS-v2](https://github.com/Keyvanhardani/SecIDS-v2)
 - 🌐 **Linkedin**: [Keyvan Hardani on Linkedin](https://www.linkedin.com/in/keyvanhardani/)
 - 📚 **Documentation**: See `USAGE.md` and `QUICKSTART.md`
@@ -308,13 +306,14 @@ python -m serving.api --model model_int8.trt --device cuda
 
 ## 📄 License
 
-**Creative Commons Attribution Non-Commercial 4.0 (CC-BY-NC-4.0)**
+Copyright (c) 2025-2026 Keyvan Hardani ([Hardani](https://hardani.de)), Munich.
 
-This work is licensed for:
-- ✅ Academic research
-- ✅ Educational purposes
-- ✅ Non-commercial security research
-- ❌ Commercial deployment (contact author for licensing)
+Licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), see [LICENSE](LICENSE).
+Non-commercial use and unchanged redistribution with attribution are permitted. Commercial use and the
+distribution of modified versions require a written licence: [hardani.de/kontakt](https://hardani.de/kontakt/).
+
+This licence applies from 3 December 2026. Earlier versions were published under CC BY-NC 4.0 and remain
+available under those terms to anyone who obtained them.
 
 ---
 
@@ -327,7 +326,7 @@ This work is licensed for:
   year = {2024},
   version = {2.1.0},
   url = {https://github.com/Keyvanhardani/SecIDS-v2},
-  license = {CC-BY-NC-4.0}
+  license = {CC-BY-NC-ND-4.0}
 }
 ```
 
@@ -339,7 +338,7 @@ This work is licensed for:
 Security Researcher & ML Engineer
 
 - 🐙 GitHub: [@Keyvanhardani](https://github.com/Keyvanhardani)
-- 📧 Email: hardani@hotmail.de
+- 🌐 Website: [hardani.de](https://hardani.de)
 - 🌐 **Linkedin**: [Keyvan Hardani on Linkedin](https://www.linkedin.com/in/keyvanhardani/)
 
 ---
